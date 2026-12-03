@@ -18,5 +18,3 @@ My names are Oluwadamilare Martin Fagbile. The 'gb' in Fagbile is a [labial-vela
 I am a fourth-year MMath student at the University of Warwick. I am passionate about mathematical research and communicating mathematics so that it is more accessible for people. I am especially interested in mathematical structures that can have a geometric meaning.
 
 My current MMath project concerns Patterson–Sullivan theory, supervised by Dr Çağrı Sert.
-
-Here is my [CV](https://bear-images.sfo2.cdn.digitaloceanspaces.com/darefagbile/dare_fagbile_cv__june_2026-2.pdf).
