@@ -1,15 +1,15 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
-description: Course materials, schedules, and resources for classes taught.
+title: Teaching
 nav: true
-nav_order: 6
-calendar: true
+nav_order: 2
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+## Warwick Mathematics Institute
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+Graduate Teaching Assistant (Supervisor), 2026–present. I conduct small-group supervisions for first-year mathematics undergraduates, mark written assignments and provide individual feedback on mathematical reasoning, rigour and exposition.
 
-{% include courses.liquid %}
+## Private tutoring
+
+Mathematics and physics tutoring for pupils aged 11–18.
