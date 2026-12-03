@@ -11,10 +11,8 @@ latest_posts:
   enabled: false
 ---
 
-Hi!
+Hi! My mathematical interests lie primarily in dynamical systems and geometry, particularly their interplay. I also enjoy mathematical exposition and making mathematical ideas more accessible.
 
-My names are Oluwadamilare Martin Fagbile. The 'gb' in Fagbile is a [labial-velar consonant](https://en.wikipedia.org/wiki/Labial%E2%80%93velar_consonant), commonly found in Niger-Congo languages. For short, I go by Dare (da-ray, the e is pronounced like that in Sade).
+My current MMath project, supervised by Dr Çağrı Sert, is on Patterson–Sullivan theory and horocyclic flows. I am studying how the geometry of negatively curved spaces relates to the growth of discrete group orbits and the construction of measures on their boundaries.
 
-I am a fourth-year MMath student at the University of Warwick. I am passionate about mathematical research and communicating mathematics so that it is more accessible for people. I am especially interested in mathematical structures that can have a geometric meaning.
-
-My current MMath project concerns Patterson–Sullivan theory, supervised by Dr Çağrı Sert.
+My full name is Oluwadamilare Martin Fagbile, but I go by Dare (da-ray, with the final vowel pronounced as in Sade). The 'gb' in Fagbile is a [labial-velar consonant](https://en.wikipedia.org/wiki/Labial%E2%80%93velar_consonant), commonly found in Niger-Congo languages.
