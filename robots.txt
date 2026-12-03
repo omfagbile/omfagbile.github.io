@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://omfagbile.github.io/sitemap.xml
+Sitemap: https://darefagbile.com/sitemap.xml
