@@ -3,6 +3,11 @@ layout: about
 title: Home
 permalink: /
 subtitle: '<span style="display:block;font-size:1.15rem;font-weight:500;color:var(--global-text-color-light, #777);margin-top:0.25rem;">Fourth-year MMath student at the University of Warwick</span>'
+profile:
+  align: right
+  image: dare-portrait.webp
+  image_circular: false
+  more_info: ''
 selected_papers: false
 social: true
 announcements:
